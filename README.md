@@ -50,3 +50,7 @@ The app is the supported route while a safe custom-ROM path for this exact Veriz
 ## License
 
 MIT; see `LICENSE`. Android SDK, Gradle, and other dependencies retain their upstream licenses.
+
+## Project updates
+
+Routine verified updates follow the [shared project publishing and improvement policy](https://github.com/75tgfmsfdg-art/Persona-Independent-AI/blob/main/docs/PROJECT-PUBLISHING-POLICY.md).
